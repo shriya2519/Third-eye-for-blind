@@ -1,1 +1,22 @@
+## About ECHO-EYE: Third Eye for Blind
+
+**ECHO-EYE** is a wearable assistive device designed to help visually-impaired individuals navigate safely and independently.  
+Built on an **Arduino Uno** platform, the system uses an **HC-SR04 ultrasonic sensor** to detect obstacles and provides real-time feedback through a **buzzer** (and optional vibration motor).  
+
+### Key Features
+- **Obstacle Detection**: Ultrasonic sensor measures distance and alerts when objects are within a safe threshold.  
+- **Intuitive Feedback**: Buzzer beeps faster as the user gets closer to an obstacle, offering clear, non-visual guidance.  
+- **Low-Cost Design**: Components such as Arduino Uno, ultrasonic sensor, and a 9 V power source keep the total cost under ₹1500 (~$20).  
+- **Wearable & Lightweight**: Can be worn as a band, belt, or small handheld unit for everyday mobility.  
+- **Open Source & Customizable**: Easy to modify and enhance with additional sensors, haptic feedback, or IoT connectivity.
+
+### Goals
+- Improve **mobility and safety** for people with visual impairments.  
+- Provide an **affordable, portable, and reliable** alternative to tools like white canes or guide dogs.  
+- Encourage further development of inclusive, **AI- and sensor-based assistive technologies**.
+
+### Future Enhancements
+- Integrating **piezoelectric power generation** (self-charging through walking).  
+- Adding **high-precision sensors** for faster response and broader detection range.  
+- Expanding to **wearable garments** for greater comfort and continuous use.
 
